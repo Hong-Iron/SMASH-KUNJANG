@@ -1,0 +1,34 @@
+{
+ "region": "전북 군산시 둔덕리",
+ "nameEn": "Kunjang University",
+ "added": "2026-12-11",
+ "rank": 222,
+ "total": 415,
+ "nearby": [
+  {
+   "code": "KCN",
+   "campus": "군산간호대학교",
+   "km": 4.0
+  },
+  {
+   "code": "HOWON",
+   "campus": "호원대학교",
+   "km": 8.1
+  },
+  {
+   "code": "KUNSAN",
+   "campus": "국립군산대학교",
+   "km": 11.1
+  },
+  {
+   "code": "WKU",
+   "campus": "원광대학교",
+   "km": 16.2
+  },
+  {
+   "code": "JBNU-IKSAN",
+   "campus": "전북대학교 익산캠퍼스",
+   "km": 17.2
+  }
+ ]
+}
